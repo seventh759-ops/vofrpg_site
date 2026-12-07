@@ -85,7 +85,7 @@ async function load() {
 }
 
 // ---- スクリーンショット：この中から、開くたびにランダムで3枚。増やすときは img/ に置いて、ここに足す ----
-const SHOTS = ["img/shot1.png", "img/shot2.png", "img/shot_skills.png", "img/shot_stats.png"];
+const SHOTS = ["img/shot1.png", "img/shot2.png", "img/shot_skills.png", "img/shot_stats.png", "img/shot_abyss_boss.png"];
 const SHOTS_SHOWN = 3;
 
 function renderShots() {
