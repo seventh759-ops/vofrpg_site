@@ -81,6 +81,8 @@ main { max-width: 760px; margin: 0 auto; }
 .job img { height: 150px; width: auto; flex: none; } /* 町の画面の立ち絵 */
 .job h3 { margin: 0; color: var(--gold-hi); }
 .job p { margin: 4px 0 0; }
+.foe img { object-fit: contain; }
+.sub-h { text-align: center; color: var(--gold); margin: 22px 0 12px; font-size: 18px; }
 .note { text-align: center; color: var(--dim); font-size: 14px; }
 
 .world { text-align: center; }
