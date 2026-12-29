@@ -85,7 +85,7 @@ async function load() {
 }
 
 // ---- スクリーンショット：この中から、開くたびにランダムで3枚。増やすときは img/ に置いて、ここに足す ----
-const SHOTS = ["img/shot1.png", "img/shot_house.png", "img/shot_skills.png", "img/shot_stats.png", "img/shot_abyss_boss.png"]; // 開発中で見た目が変わるので、明らかに古くなった画面は新しいものと入れかえていく
+const SHOTS = ["img/shot_town.png", "img/shot_house.png", "img/shot_smith.png", "img/shot_skills.png", "img/shot_stats.png", "img/shot_abyss_boss.png"]; // 開発中で見た目が変わるので、明らかに古くなった画面は新しいものと入れかえていく
 const SHOTS_SHOWN = 3;
 
 function renderShots() {
